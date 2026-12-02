@@ -40,8 +40,8 @@
     "notificado_aberto": false
   },
   "Senac EAD::Técnico em Transações Imobiliárias EAD PSG": {
-    "aberto": true,
-    "notificado_aberto": true
+    "aberto": false,
+    "notificado_aberto": false
   },
   "Senac EAD::Técnico em Desenvolvimento de Sistemas PSG EAD": {
     "aberto": false,
@@ -60,16 +60,16 @@
     "notificado_aberto": false
   },
   "Senac EAD::Técnico em Qualidade EAD PSG": {
-    "aberto": true,
-    "notificado_aberto": true
+    "aberto": false,
+    "notificado_aberto": false
   },
   "Senac EAD::Técnico em Recursos Humanos EAD PSG": {
     "aberto": false,
     "notificado_aberto": false
   },
   "Senac EAD::Técnico em Secretariado EAD PSG": {
-    "aberto": true,
-    "notificado_aberto": true
+    "aberto": false,
+    "notificado_aberto": false
   },
   "Senac EAD::Técnico em Segurança do Trabalho EAD PSG": {
     "aberto": false,
